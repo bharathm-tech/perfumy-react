@@ -1,0 +1,42 @@
+.navbar{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 1rem;
+}
+
+.search{
+    width: 70%;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.search input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.product-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.about{
+    background-color: black;
+    color: white;
+    padding: 2rem;
+
+}
+
+
