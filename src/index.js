@@ -9,7 +9,7 @@ import Search from "./components/search"
 import Products from "./components/product"
 import About from "./components/about"
 import Footer from "./components/footer"
-import App from "./app"
+import App from "./App"
 
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
